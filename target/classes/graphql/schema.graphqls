@@ -1,0 +1,16 @@
+type GraphQlDemo {
+  id: ID
+  name: String
+  age: String
+}
+
+type Query {
+  getData: [GraphQlDemo]
+  getDataById (id:ID!): GraphQlDemo
+}
+
+type Mutation {
+  addData(id:ID,name: String!, age: String!): GraphQlDemo
+  deleteDataById (id:ID!): Boolean
+}
+
